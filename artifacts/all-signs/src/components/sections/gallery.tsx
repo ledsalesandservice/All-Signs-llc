@@ -11,6 +11,9 @@ import g9 from "@assets/IMG_8978_1777001383006.jpeg";
 import g10 from "@assets/IMG_8989_1777001349378.jpeg";
 import g11 from "@assets/IMG_8981_1777001383005.jpeg";
 import g12 from "@assets/IMG_8987_1777001349378.jpeg";
+import g13 from "@assets/IMG_9022_1777005833311.jpeg";
+import g14 from "@assets/IMG_9025_1777005833312.jpeg";
+import g15 from "@assets/IMG_9023_1777005833312.jpeg";
 
 type Project = {
   img: string;
@@ -104,6 +107,27 @@ const projects: Project[] = [
     location: "Multiple South Jersey Locations",
     tag: "Custom Branded Awnings",
     story: "Hand-fabricated red-and-white striped awnings for the Jersey-favorite ice and custard stand — leaving the shop and headed for install.",
+  },
+  {
+    img: g13,
+    name: "Tilton Square Theatre",
+    location: "Northfield, NJ (Tilton Plaza)",
+    tag: "Neon + LED Video Marquee",
+    story: "Hand-bent neon lettering paired with a full programmable LED video marquee for the independent IMAX theater at Tilton Plaza — the centerpiece of the storefront, day and night.",
+  },
+  {
+    img: g15,
+    name: "Tilton Square Theatre — Install Day",
+    location: "Northfield, NJ (Tilton Plaza)",
+    tag: "Crane Install",
+    story: "Setting the LED video panel into the marquee frame with the boom truck — the kind of in-house install we've been doing along Tilton Road for years.",
+  },
+  {
+    img: g14,
+    name: "Bolero Resort & Conference Center",
+    location: "Wildwood, NJ",
+    tag: "LED Video Panel Tower",
+    story: "A stacked column of programmable LED video panels mounted to the tower of the Wildwood resort — visible from blocks down the strip.",
   },
 ];
 

@@ -4,7 +4,7 @@ import servicePush from "@assets/IMG_8980_1777001383006.jpeg";
 import serviceVinyl from "@assets/IMG_8981_1777001383005.jpeg";
 import serviceAwning from "@assets/IMG_8987_1777001349378.jpeg";
 import serviceExterior from "@assets/IMG_8994_1777001349378.jpeg";
-import serviceLed from "@assets/IMG_8989_1777001349378.jpeg";
+import serviceLed from "@assets/IMG_9021_1777005833311.png";
 
 const services = [
   { 
@@ -75,7 +75,7 @@ export function Services() {
               </a>
             </div>
             <div className="relative h-64 lg:h-auto min-h-[400px]">
-              <img src={serviceLed} alt="LED message board installation by All Signs LLC" className="absolute inset-0 w-full h-full object-cover" />
+              <img src={serviceLed} alt="LED video marquee fabricated by All Signs LLC for Tilton Square Theatre" className="absolute inset-0 w-full h-full object-cover" />
             </div>
           </div>
         </div>
