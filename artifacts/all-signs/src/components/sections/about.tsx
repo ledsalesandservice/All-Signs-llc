@@ -1,5 +1,6 @@
 import { CheckCircle2 } from "lucide-react";
 import aboutShop from "@assets/IMG_8975_1777001383006.png";
+import { Reveal } from "@/components/ui/reveal";
 
 export function About() {
   return (
@@ -9,7 +10,7 @@ export function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           
           {/* Image Side */}
-          <div className="relative">
+          <Reveal className="relative">
             <div className="absolute -top-4 -left-4 w-24 h-24 bg-secondary/10 rounded-full blur-2xl" />
             <div className="absolute -bottom-8 -right-8 w-32 h-32 bg-primary/5 rounded-full blur-2xl" />
             
@@ -35,10 +36,10 @@ export function About() {
                 <div className="text-xs text-muted-foreground mt-1">Fabrication</div>
               </div>
             </div>
-          </div>
+          </Reveal>
 
           {/* Content Side */}
-          <div>
+          <Reveal delay={120}>
             <h2 className="text-secondary font-bold tracking-wider uppercase mb-2">About All Signs LLC</h2>
             <h3 className="text-4xl md:text-5xl font-display font-bold text-primary mb-6">Your Hometown Sign Shop.</h3>
             
@@ -81,7 +82,7 @@ export function About() {
             <a href="#contact" className="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-4 rounded-md font-bold text-lg hover:bg-primary/90 transition-all shadow-md hover:shadow-lg">
               Meet the Team
             </a>
-          </div>
+          </Reveal>
 
         </div>
 

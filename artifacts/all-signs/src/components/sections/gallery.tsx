@@ -1,4 +1,5 @@
 import { MapPin } from "lucide-react";
+import { Reveal } from "@/components/ui/reveal";
 import g1 from "@assets/IMG_8993_1777001349378.jpeg";
 import g2 from "@assets/IMG_9001_1777001330394.jpeg";
 import g3 from "@assets/IMG_8996_1777001330394.png";
@@ -184,28 +185,30 @@ export function Gallery() {
     <section id="gallery" className="py-24 bg-white">
       <div className="container mx-auto px-4 lg:px-8">
         
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
-          <div className="max-w-2xl">
-            <h2 className="text-secondary font-bold tracking-wider uppercase mb-2">Our Work</h2>
-            <h3 className="text-4xl md:text-5xl font-display font-bold text-primary">Built for Our South Jersey Neighbors.</h3>
-            <p className="text-muted-foreground text-lg mt-4">
-              Real signs for real businesses — from corner taverns serving since the '30s to brand-new dispensaries opening this year.
-            </p>
+        <Reveal>
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+            <div className="max-w-2xl">
+              <h2 className="text-secondary font-bold tracking-wider uppercase mb-2">Our Work</h2>
+              <h3 className="text-4xl md:text-5xl font-display font-bold text-primary">Built for Our South Jersey Neighbors.</h3>
+              <p className="text-muted-foreground text-lg mt-4">
+                Real signs for real businesses — from corner taverns serving since the '30s to brand-new dispensaries opening this year.
+              </p>
+            </div>
+            <div>
+              <a href="#contact" className="inline-flex items-center justify-center bg-primary/5 text-primary px-6 py-3 rounded-md font-bold hover:bg-primary/10 transition-colors whitespace-nowrap">
+                Start Your Project
+              </a>
+            </div>
           </div>
-          <div>
-            <a href="#contact" className="inline-flex items-center justify-center bg-primary/5 text-primary px-6 py-3 rounded-md font-bold hover:bg-primary/10 transition-colors whitespace-nowrap">
-              Start Your Project
-            </a>
-          </div>
-        </div>
+        </Reveal>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((p, idx) => (
-            <article 
-              key={idx} 
-              className="group relative bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg border border-border transition-all duration-300 flex flex-col"
-              data-testid={`gallery-card-${idx}`}
-            >
+            <Reveal key={idx} delay={(idx % 3) * 80} className="h-full">
+              <article
+                className="group relative bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg border border-border transition-shadow duration-300 flex flex-col h-full"
+                data-testid={`gallery-card-${idx}`}
+              >
               {/* Image */}
               <div className="relative aspect-[4/3] overflow-hidden bg-muted">
                 <img 
@@ -233,7 +236,8 @@ export function Gallery() {
                   {p.story}
                 </p>
               </div>
-            </article>
+              </article>
+            </Reveal>
           ))}
         </div>
 
