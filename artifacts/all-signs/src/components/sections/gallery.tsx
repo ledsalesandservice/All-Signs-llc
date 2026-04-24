@@ -1,80 +1,50 @@
-import channelLettersImg from "@/assets/channel-letters.png";
-import ledWallImg from "@/assets/led-wall.png";
-import heroBg from "@/assets/hero-bg.png";
+import gallery1 from "@/assets/gallery-1.png";
+import gallery2 from "@/assets/gallery-2.png";
+import serviceChannel from "@/assets/service-channel.png";
+import servicePush from "@/assets/service-push.png";
+import serviceLed from "@/assets/service-led.png";
+import serviceAwning from "@/assets/service-awning.png";
 
-const projects = [
-  { img: channelLettersImg, id: "PRJ-01", type: "Illuminated Lettering" },
-  { img: ledWallImg, id: "PRJ-02", type: "Digital Display" },
-  { img: heroBg, id: "PRJ-03", type: "Architectural Build" },
+const galleryImages = [
+  { img: gallery1, alt: "Illuminated storefront sign" },
+  { img: gallery2, alt: "Vintage neon and metal sign" },
+  { img: serviceChannel, alt: "Channel letters installed" },
+  { img: servicePush, alt: "Push-through acrylic sign" },
+  { img: serviceLed, alt: "LED video wall display" },
+  { img: serviceAwning, alt: "Custom fabric awning" },
 ];
 
 export function Gallery() {
   return (
-    <section id="gallery" className="py-20 bg-background font-mono border-b border-border">
+    <section id="gallery" className="py-24 bg-white">
       <div className="container mx-auto px-4 lg:px-8">
         
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+          <div className="max-w-2xl">
+            <h2 className="text-secondary font-bold tracking-wider uppercase mb-2">Our Work</h2>
+            <h3 className="text-4xl md:text-5xl font-display font-bold text-primary">Recent Installations.</h3>
+          </div>
           <div>
-            <h2 className="text-sm text-primary uppercase tracking-widest mb-4 flex items-center gap-2">
-              <span className="w-2 h-2 bg-primary" /> [03] Schematics
-            </h2>
-            <p className="text-3xl md:text-5xl uppercase font-bold tracking-tight">Visual Records</p>
-          </div>
-          <div className="text-[10px] text-muted-foreground text-right uppercase mt-4 md:mt-0">
-            CAPTURED DATA <br />
-            {projects.length} RECORDS FOUND
+            <a href="#contact" className="inline-flex items-center justify-center bg-primary/5 text-primary px-6 py-3 rounded-md font-bold hover:bg-primary/10 transition-colors">
+              See More Work
+            </a>
           </div>
         </div>
 
-        {/* Asymmetric Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-4 lg:gap-8">
-          
-          {/* Main Large Item */}
-          <div className="md:col-span-8 border border-border bg-card p-4 relative group">
-            <div className="absolute top-6 left-6 text-[10px] text-primary bg-background/90 px-2 py-1 z-10 border border-primary/20 uppercase font-bold backdrop-blur">
-              {projects[0].id} // {projects[0].type}
-            </div>
-            
-            <div className="relative aspect-[16/9] md:aspect-[4/3] overflow-hidden bg-background">
-              <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 mix-blend-overlay z-10 transition-opacity" />
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
+          {galleryImages.map((item, idx) => (
+            <div key={idx} className="group relative aspect-square overflow-hidden rounded-xl bg-muted cursor-pointer shadow-sm hover:shadow-md transition-shadow">
               <img 
-                src={projects[0].img} 
-                alt={projects[0].type} 
-                className="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700"
+                src={item.img} 
+                alt={item.alt} 
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
+              {/* Subtle gradient overlay on hover */}
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </div>
-            
-            <div className="mt-4 flex justify-between items-center text-xs uppercase text-muted-foreground border-t border-border pt-4">
-              <span>STATUS: COMPLETE</span>
-              <span>COORD: VERIFIED</span>
-            </div>
-          </div>
-
-          {/* Stacked Small Items */}
-          <div className="md:col-span-4 flex flex-col gap-4 lg:gap-8">
-            {projects.slice(1).map((proj, idx) => (
-              <div key={proj.id} className="flex-1 border border-border bg-card p-4 relative group flex flex-col">
-                <div className="absolute top-6 left-6 text-[10px] text-primary bg-background/90 px-2 py-1 z-10 border border-primary/20 uppercase font-bold backdrop-blur">
-                  {proj.id} // {proj.type}
-                </div>
-                
-                <div className="relative flex-1 min-h-[200px] overflow-hidden bg-background">
-                  <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 mix-blend-overlay z-10 transition-opacity" />
-                  <img 
-                    src={proj.img} 
-                    alt={proj.type} 
-                    className="absolute inset-0 w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700"
-                  />
-                </div>
-                
-                <div className="mt-4 flex justify-between items-center text-[10px] uppercase text-muted-foreground border-t border-border pt-4">
-                  <span>STATUS: COMPLETE</span>
-                </div>
-              </div>
-            ))}
-          </div>
-
+          ))}
         </div>
+
       </div>
     </section>
   );

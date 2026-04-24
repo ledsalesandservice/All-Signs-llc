@@ -48,3 +48,63 @@ id = "9nuhvxQH3pmG39iboC22B"
 uri = "file://artifacts/all-signs/src/assets/fabrication-tech.png"
 type = "image"
 title = "technical sign fabrication photo"
+
+[[generated]]
+id = "8oGI0_BoDzXUJYr1DJ725"
+uri = "file://artifacts/all-signs/src/assets/hero-bg-new.png"
+type = "image"
+title = "Storefront sign hero image"
+
+[[generated]]
+id = "Jk7gGvryS2NZ6YrcBoNcx"
+uri = "file://artifacts/all-signs/src/assets/service-channel.png"
+type = "image"
+title = "Channel letters sign"
+
+[[generated]]
+id = "-iWxE9b2ZuSjUdKVbgQF3"
+uri = "file://artifacts/all-signs/src/assets/service-push.png"
+type = "image"
+title = "Push-through letters sign"
+
+[[generated]]
+id = "usQ8ttPwwuKNiw_nyaGva"
+uri = "file://artifacts/all-signs/src/assets/service-vinyl.png"
+type = "image"
+title = "Vinyl lettering sign"
+
+[[generated]]
+id = "XlvvGh7egOmaKxaatsrQ2"
+uri = "file://artifacts/all-signs/src/assets/service-led.png"
+type = "image"
+title = "4x8 LED display sign"
+
+[[generated]]
+id = "McyrkFETCFUn3X_quHCJ7"
+uri = "file://artifacts/all-signs/src/assets/service-awning.png"
+type = "image"
+title = "Custom awning sign"
+
+[[generated]]
+id = "NB62AX57AzuS69owI4LeX"
+uri = "file://artifacts/all-signs/src/assets/service-exterior.png"
+type = "image"
+title = "Exterior business sign"
+
+[[generated]]
+id = "eP1IVP6guK8Gl9cLWEH9a"
+uri = "file://artifacts/all-signs/src/assets/about-shop.png"
+type = "image"
+title = "Sign shop fabrication"
+
+[[generated]]
+id = "GgjSiKoOItnTkMj_3LR04"
+uri = "file://artifacts/all-signs/src/assets/gallery-1.png"
+type = "image"
+title = "Gallery sign 1"
+
+[[generated]]
+id = "ufKs5Iigulihwj4EzRoaV"
+uri = "file://artifacts/all-signs/src/assets/gallery-2.png"
+type = "image"
+title = "Gallery sign 2"

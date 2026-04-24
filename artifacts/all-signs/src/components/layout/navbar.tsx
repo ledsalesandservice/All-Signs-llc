@@ -1,69 +1,77 @@
 import { Link } from "wouter";
-import { Phone, Menu, X, ArrowUpRight } from "lucide-react";
-import { useState } from "react";
+import { Phone, Menu, X, ArrowRight } from "lucide-react";
+import { useState, useEffect } from "react";
 import logoImg from '@assets/image_1776997745490.png';
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 20);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border font-mono">
-      <div className="container mx-auto flex items-stretch h-20">
+    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? "bg-white shadow-md py-2" : "bg-white/95 backdrop-blur-sm py-4"}`}>
+      <div className="container mx-auto px-4 lg:px-8 flex items-center justify-between">
         
         {/* Logo Section */}
-        <Link href="/" className="flex items-center px-6 border-r border-border hover:bg-white/5 transition-colors group">
-          <img src={logoImg} alt="All Signs LLC" className="h-12 w-auto group-hover:opacity-90 transition-opacity" />
+        <Link href="/" className="flex items-center">
+          <img src={logoImg} alt="All Signs LLC" className="h-14 w-auto md:h-16 transition-all" />
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex flex-1">
-          <a href="#specs" className="flex items-center justify-center px-8 border-r border-border text-xs uppercase tracking-widest text-muted-foreground hover:text-primary hover:bg-primary/5 transition-all">
-            [01] Specs
-          </a>
-          <a href="#fabrication" className="flex items-center justify-center px-8 border-r border-border text-xs uppercase tracking-widest text-muted-foreground hover:text-primary hover:bg-primary/5 transition-all">
-            [02] Fabrication
-          </a>
-          <a href="#gallery" className="flex items-center justify-center px-8 border-r border-border text-xs uppercase tracking-widest text-muted-foreground hover:text-primary hover:bg-primary/5 transition-all">
-            [03] Schematics
-          </a>
-          
-          <div className="flex-1" /> {/* Spacer */}
-
-          <div className="flex items-center px-8 border-l border-border text-xs text-muted-foreground gap-2 bg-blueprint-grid-small">
-            <Phone className="w-3 h-3 text-primary" />
-            <a href="tel:6098390122" className="hover:text-primary transition-colors">SYS.COMM: 609.839.0122</a>
-          </div>
-          
-          <a href="#contact" className="flex items-center justify-center px-8 bg-primary text-primary-foreground text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all gap-2 tech-corner">
-            Init Sequence <ArrowUpRight className="w-4 h-4" />
-          </a>
+        <nav className="hidden lg:flex items-center gap-8 font-sans font-medium text-sm text-foreground">
+          <a href="#services" className="hover:text-secondary transition-colors">Services</a>
+          <a href="#about" className="hover:text-secondary transition-colors">About Us</a>
+          <a href="#gallery" className="hover:text-secondary transition-colors">Gallery</a>
+          <a href="#contact" className="hover:text-secondary transition-colors">Contact</a>
         </nav>
 
+        {/* CTA & Phone */}
+        <div className="hidden lg:flex items-center gap-6">
+          <div className="flex flex-col items-end">
+            <span className="text-xs text-muted-foreground font-medium uppercase tracking-wider">Call Us Today</span>
+            <a href="tel:6098390122" className="flex items-center gap-2 text-lg font-display font-bold text-primary hover:text-secondary transition-colors">
+              <Phone className="w-5 h-5" />
+              (609) 839-0122
+            </a>
+          </div>
+          <a href="#contact" className="flex items-center gap-2 bg-secondary text-secondary-foreground px-6 py-3 rounded-md font-bold hover:bg-secondary/90 transition-colors shadow-sm hover:shadow">
+            Get a Quote <ArrowRight className="w-4 h-4" />
+          </a>
+        </div>
+
         {/* Mobile Toggle */}
-        <div className="flex-1 flex justify-end md:hidden">
-          <button className="px-6 border-l border-border flex items-center text-primary" onClick={() => setIsOpen(!isOpen)}>
-            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+        <div className="lg:hidden flex items-center gap-4">
+          <a href="tel:6098390122" className="text-primary hover:text-secondary">
+            <Phone className="w-6 h-6" />
+          </a>
+          <button className="text-primary" onClick={() => setIsOpen(!isOpen)}>
+            {isOpen ? <X className="w-8 h-8" /> : <Menu className="w-8 h-8" />}
           </button>
         </div>
 
-        {/* Mobile Nav */}
-        {isOpen && (
-          <div className="fixed top-20 left-0 right-0 bg-background border-b border-border z-40 flex flex-col font-mono text-sm uppercase tracking-widest">
-            <a href="#specs" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border flex justify-between items-center text-foreground hover:text-primary">
-              <span className="text-muted-foreground">[01]</span> Specs
-            </a>
-            <a href="#fabrication" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border flex justify-between items-center text-foreground hover:text-primary">
-              <span className="text-muted-foreground">[02]</span> Fabrication
-            </a>
-            <a href="#gallery" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border flex justify-between items-center text-foreground hover:text-primary">
-              <span className="text-muted-foreground">[03]</span> Schematics
-            </a>
-            <a href="#contact" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border flex justify-between items-center bg-primary text-primary-foreground font-bold">
-              Init Sequence <ArrowUpRight className="w-4 h-4" />
+      </div>
+
+      {/* Mobile Nav Dropdown */}
+      {isOpen && (
+        <div className="lg:hidden absolute top-full left-0 right-0 bg-white border-t border-border shadow-xl flex flex-col font-sans font-medium">
+          <a href="#services" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border text-foreground hover:bg-muted">Services</a>
+          <a href="#about" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border text-foreground hover:bg-muted">About Us</a>
+          <a href="#gallery" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border text-foreground hover:bg-muted">Gallery</a>
+          <a href="#contact" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border text-foreground hover:bg-muted">Contact</a>
+          <div className="p-6 bg-muted">
+            <a href="#contact" onClick={() => setIsOpen(false)} className="flex items-center justify-center gap-2 bg-secondary text-secondary-foreground w-full py-3 rounded-md font-bold text-center">
+              Request a Quote
             </a>
           </div>
-        )}
-      </div>
+        </div>
+      )}
     </header>
   );
 }

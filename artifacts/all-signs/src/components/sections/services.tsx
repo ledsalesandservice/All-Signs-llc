@@ -1,128 +1,121 @@
-import { ArrowUpRight } from "lucide-react";
-import storefrontSmall from "@/assets/storefront-led-small.png";
-import storefrontMedium from "@/assets/storefront-led-medium.png";
-import storefrontLarge from "@/assets/storefront-led-large.png";
+import { ArrowRight } from "lucide-react";
+import serviceChannel from "@/assets/service-channel.png";
+import servicePush from "@/assets/service-push.png";
+import serviceVinyl from "@/assets/service-vinyl.png";
+import serviceLed from "@/assets/service-led.png";
+import serviceAwning from "@/assets/service-awning.png";
+import serviceExterior from "@/assets/service-exterior.png";
 
-const specs = [
-  { id: "S-01", title: "Channel Letters", desc: "Illuminated 3D typography. Aluminum returns, acrylic faces, internal LED modules." },
-  { id: "S-02", title: "Push-Through", desc: "Architectural metal panels with precision-routed acrylic elements pushing through for multi-dimensional glow." },
-  { id: "S-03", title: "Vinyl Graphics", desc: "High-performance polymeric films for storefront windows, architectural walls, and fleet vehicles." },
-  { id: "S-04", title: "Awnings", desc: "Structural aluminum frames covered in weather-resistant technical fabrics with integrated branding." },
-  { id: "S-05", title: "Monuments", desc: "Freestanding ground structures integrating masonry, metalwork, and illumination systems." },
+const services = [
+  { 
+    id: "channel", 
+    title: "Channel Letters", 
+    desc: "Make your storefront glow. We fabricate and install custom illuminated 3D letters that give your business a professional, highly visible presence day and night.",
+    img: serviceChannel
+  },
+  { 
+    id: "push", 
+    title: "Push-Through Signs", 
+    desc: "For a modern, high-end architectural look, our push-through acrylic signs offer a clean, multi-dimensional glow perfect for contemporary businesses.",
+    img: servicePush
+  },
+  { 
+    id: "vinyl", 
+    title: "Vinyl Graphics & Lettering", 
+    desc: "Transform your windows, walls, and vehicles. We use premium vinyl to create crisp, durable graphics that turn empty space into advertising.",
+    img: serviceVinyl
+  },
+  { 
+    id: "awning", 
+    title: "Custom Awnings", 
+    desc: "Enhance your shop's exterior with beautiful, weather-resistant fabric awnings that provide shade and feature your integrated business branding.",
+    img: serviceAwning
+  },
+  { 
+    id: "exterior", 
+    title: "Exterior Business Signage", 
+    desc: "From freestanding monument signs to large commercial complex displays, we handle the masonry, metalwork, and electrical to make you stand out.",
+    img: serviceExterior
+  },
 ];
 
 export function Services() {
   return (
-    <section id="specs" className="py-20 bg-background font-mono border-b border-border relative">
+    <section id="services" className="py-24 bg-muted/30">
       <div className="container mx-auto px-4 lg:px-8">
         
-        <div className="border border-border bg-card">
-          
-          {/* Header Row */}
-          <div className="grid grid-cols-1 md:grid-cols-4 border-b border-border">
-            <div className="p-6 md:p-8 col-span-1 md:col-span-3 border-b md:border-b-0 md:border-r border-border">
-              <h2 className="text-sm text-primary uppercase tracking-widest mb-4 flex items-center gap-2">
-                <span className="w-2 h-2 bg-primary" /> [01] Specifications
-              </h2>
-              <p className="text-3xl md:text-5xl uppercase font-bold tracking-tight">Technical Capabilities</p>
-            </div>
-            <div className="p-6 md:p-8 flex items-end justify-end">
-              <div className="text-[10px] text-muted-foreground text-right uppercase">
-                ALL SYSTEMS<br />OPERATIONAL
-              </div>
-            </div>
-          </div>
+        <div className="text-center max-w-3xl mx-auto mb-16">
+          <h2 className="text-secondary font-bold tracking-wider uppercase mb-2">Our Sign Solutions</h2>
+          <h3 className="text-4xl md:text-5xl font-display font-bold text-primary mb-6">Everything Your Business Needs to Stand Out.</h3>
+          <p className="text-muted-foreground text-lg">
+            We are a full-service sign company. From design and permits to fabrication and installation, we handle the entire process to get your business noticed.
+          </p>
+        </div>
 
-          {/* Special Section: LED Walls */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 border-b border-border relative overflow-hidden group">
-            <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />
-            
-            <div className="p-8 lg:p-12 border-b lg:border-b-0 lg:border-r border-border flex flex-col justify-center relative z-10">
-              <div className="inline-block bg-primary text-primary-foreground text-[10px] font-bold px-2 py-1 uppercase tracking-widest w-max mb-6">
-                FOCUS_AREA
+        {/* Featured Service: LED Walls */}
+        <div className="bg-white rounded-2xl shadow-sm border border-border overflow-hidden mb-8 lg:mb-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2">
+            <div className="p-8 lg:p-12 flex flex-col justify-center">
+              <div className="inline-block bg-secondary/10 text-secondary text-sm font-bold px-3 py-1 rounded-full w-max mb-6">
+                OUR SPECIALTY
               </div>
-              <h3 className="text-3xl font-bold uppercase mb-4 text-foreground">Digital Displays // LED Walls</h3>
+              <h4 className="text-3xl font-display font-bold text-primary mb-4">LED Video Walls & Digital Displays</h4>
               
-              <div className="space-y-4 text-sm text-muted-foreground leading-relaxed mb-8">
+              <div className="space-y-4 text-muted-foreground text-lg mb-8">
                 <p>
                   We engineer and install programmable LED video walls for commercial applications of <strong>every size</strong>.
                 </p>
-                <p className="border-l border-primary pl-4 text-foreground">
-                  Our specialty is the <strong>4'x8' storefront display</strong>. This is the sweet spot for mom-and-pop shops, local retail, and neighborhood businesses looking for high-impact digital messaging without stadium-scale budgets.
-                </p>
+                <div className="bg-muted p-4 rounded-lg border-l-4 border-secondary">
+                  <p className="text-foreground font-medium">
+                    Our specialty is the <strong>4'x8' storefront display</strong>. This is the sweet spot for mom-and-pop shops, local retail, and neighborhood businesses looking for high-impact digital messaging without massive stadium-scale budgets.
+                  </p>
+                </div>
                 <p>
-                  From single-panel window units to massive exterior facades, we handle the mounting hardware, power supply routing, and digital controller setup.
+                  From single-panel 4x8 window units up to large exterior architectural facades, we handle the mounting hardware, power supply routing, and digital controller setup.
                 </p>
               </div>
 
-              <div className="grid grid-cols-3 gap-4 mt-auto">
-                <div className="border border-border p-4 bg-background">
-                  <div className="text-[10px] text-primary mb-1 uppercase">Standard</div>
-                  <div className="font-bold text-lg">4' x 8'</div>
-                </div>
-                <div className="border border-border p-4 bg-background">
-                  <div className="text-[10px] text-primary mb-1 uppercase">Mid-Scale</div>
-                  <div className="font-bold text-lg">10' x 20'</div>
-                </div>
-                <div className="border border-border p-4 bg-background">
-                  <div className="text-[10px] text-primary mb-1 uppercase">Custom</div>
-                  <div className="font-bold text-lg">Any Size</div>
-                </div>
-              </div>
+              <a href="#contact" className="inline-flex items-center gap-2 text-secondary font-bold hover:text-primary transition-colors mt-auto group">
+                Ask about our 4'x8' packages <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </a>
             </div>
-
-            <div className="p-8 grid grid-rows-3 gap-4 bg-blueprint-grid-small relative z-10">
-              <div className="row-span-1 border border-border bg-background p-2 flex items-center gap-4 relative group/img overflow-hidden">
-                <img src={storefrontSmall} alt="4x8 LED Sign" className="h-full w-32 object-cover grayscale group-hover/img:grayscale-0 transition-all" />
-                <div>
-                  <div className="text-xs text-primary uppercase font-bold">TYPE_A</div>
-                  <div className="text-xs text-muted-foreground">Local Retail / 4'x8' / Window Mount</div>
-                </div>
-                <ArrowUpRight className="absolute right-4 top-1/2 -translate-y-1/2 text-border group-hover/img:text-primary transition-colors" />
-              </div>
-              <div className="row-span-1 border border-border bg-background p-2 flex items-center gap-4 relative group/img overflow-hidden">
-                <img src={storefrontMedium} alt="Medium LED Sign" className="h-full w-32 object-cover grayscale group-hover/img:grayscale-0 transition-all" />
-                <div>
-                  <div className="text-xs text-primary uppercase font-bold">TYPE_B</div>
-                  <div className="text-xs text-muted-foreground">Commercial / Mid-Scale / Exterior Wall</div>
-                </div>
-                <ArrowUpRight className="absolute right-4 top-1/2 -translate-y-1/2 text-border group-hover/img:text-primary transition-colors" />
-              </div>
-              <div className="row-span-1 border border-border bg-background p-2 flex items-center gap-4 relative group/img overflow-hidden">
-                <img src={storefrontLarge} alt="Large LED Sign" className="h-full w-32 object-cover grayscale group-hover/img:grayscale-0 transition-all" />
-                <div>
-                  <div className="text-xs text-primary uppercase font-bold">TYPE_C</div>
-                  <div className="text-xs text-muted-foreground">Architectural / Large / Facade Integration</div>
-                </div>
-                <ArrowUpRight className="absolute right-4 top-1/2 -translate-y-1/2 text-border group-hover/img:text-primary transition-colors" />
-              </div>
+            <div className="relative h-64 lg:h-auto">
+              <img src={serviceLed} alt="4x8 LED Video Wall Display" className="absolute inset-0 w-full h-full object-cover" />
             </div>
           </div>
-
-          {/* Other Specs Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-            {specs.map((spec, i) => (
-              <div key={spec.id} className={`p-8 border-border relative hover:bg-white/[0.02] transition-colors ${i % 3 !== 2 ? 'lg:border-r' : ''} ${i < 3 ? 'border-b' : ''} ${i === 3 && 'md:border-b-0'} ${i === 4 && 'border-b md:border-b-0'}`}>
-                <div className="text-[10px] text-muted-foreground mb-4 uppercase flex justify-between">
-                  <span>{spec.id}</span>
-                  <span>STATUS: ACTIVE</span>
-                </div>
-                <h4 className="text-xl font-bold uppercase mb-4 text-foreground">{spec.title}</h4>
-                <p className="text-xs text-muted-foreground leading-relaxed">{spec.desc}</p>
-              </div>
-            ))}
-            
-            <div className="p-8 border-t lg:border-t-0 border-border bg-primary/5 flex flex-col justify-center items-center text-center group cursor-pointer">
-              <a href="#contact" className="absolute inset-0 z-10" aria-label="Request custom build" />
-              <div className="w-12 h-12 border border-primary rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-background transition-colors">
-                <ArrowUpRight className="w-6 h-6" />
-              </div>
-              <h4 className="text-xl font-bold uppercase text-primary">Custom Build</h4>
-              <p className="text-xs text-muted-foreground mt-2 uppercase">INITIATE REQUEST</p>
-            </div>
-          </div>
-
         </div>
+
+        {/* Services Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {services.map((service) => (
+            <div key={service.id} className="bg-white rounded-xl shadow-sm border border-border overflow-hidden group hover:shadow-md transition-shadow">
+              <div className="aspect-[4/3] overflow-hidden relative">
+                <img 
+                  src={service.img} 
+                  alt={service.title} 
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-6 md:p-8">
+                <h4 className="text-xl font-display font-bold text-primary mb-3">{service.title}</h4>
+                <p className="text-muted-foreground leading-relaxed mb-6">{service.desc}</p>
+                <a href="#contact" className="inline-flex items-center gap-2 text-primary font-bold hover:text-secondary transition-colors group/link">
+                  Learn More <ArrowRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
+                </a>
+              </div>
+            </div>
+          ))}
+          
+          <div className="bg-primary text-primary-foreground rounded-xl shadow-sm overflow-hidden flex flex-col justify-center items-center text-center p-8 relative">
+            <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white to-transparent" />
+            <h4 className="text-2xl font-display font-bold mb-4 relative z-10">Need Sign Service or Repair?</h4>
+            <p className="text-primary-foreground/80 mb-8 relative z-10">We don't just build new signs. We fix broken neon, replace burnt-out LEDs, and maintain existing signage.</p>
+            <a href="tel:6098390122" className="bg-white text-primary px-6 py-3 rounded-md font-bold hover:bg-gray-100 transition-colors relative z-10">
+              Call for Service
+            </a>
+          </div>
+        </div>
+
       </div>
     </section>
   );

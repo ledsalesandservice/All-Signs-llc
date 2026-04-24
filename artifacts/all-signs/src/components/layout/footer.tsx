@@ -1,42 +1,78 @@
+import { Phone, MapPin, Mail, Clock, ArrowRight } from "lucide-react";
 import logoImg from '@assets/image_1776997745490.png';
 
 export function Footer() {
   return (
-    <footer className="bg-background border-t border-border font-mono relative overflow-hidden bg-blueprint-grid">
-      <div className="absolute top-0 left-0 w-full h-px bg-primary/20" />
-      
-      <div className="container mx-auto p-8 lg:p-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 border border-border bg-background/80 backdrop-blur p-8">
+    <footer className="bg-primary text-primary-foreground pt-16 pb-8">
+      <div className="container mx-auto px-4 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           
-          <div className="md:col-span-2 flex flex-col gap-6 border-b md:border-b-0 md:border-r border-border pb-8 md:pb-0 md:pr-8">
-            <img src={logoImg} alt="All Signs LLC" className="h-10 w-auto opacity-90" />
-            <div className="space-y-1 text-xs text-muted-foreground uppercase">
-              <p>ID: ALL_SIGNS_LLC_NJ</p>
-              <p>COORD: 28 CAMBRIA AVE, PLEASANTVILLE, NJ 08232</p>
-              <p>TYPE: INDUSTRIAL FABRICATION FACILITY</p>
-              <p>STATUS: ONLINE</p>
-            </div>
+          {/* Brand Info */}
+          <div className="flex flex-col gap-6">
+            <img src={logoImg} alt="All Signs LLC" className="h-16 w-auto object-contain object-left bg-white/10 p-2 rounded-lg" />
+            <p className="text-primary-foreground/80 leading-relaxed">
+              Your hometown sign shop serving Pleasantville and the South Jersey shore region. We build signs that help local businesses get noticed.
+            </p>
           </div>
 
-          <div className="flex flex-col gap-4 border-b md:border-b-0 md:border-r border-border pb-8 md:pb-0 md:pr-8">
-            <div className="text-xs font-bold text-primary tracking-widest uppercase mb-2">SYSTEM_LINKS</div>
-            <a href="#specs" className="text-xs text-muted-foreground hover:text-foreground uppercase">[01] Specifications</a>
-            <a href="#fabrication" className="text-xs text-muted-foreground hover:text-foreground uppercase">[02] Fabrication</a>
-            <a href="#gallery" className="text-xs text-muted-foreground hover:text-foreground uppercase">[03] Schematics</a>
-            <a href="#contact" className="text-xs text-muted-foreground hover:text-foreground uppercase">[04] Comms</a>
+          {/* Quick Links */}
+          <div>
+            <h4 className="text-lg font-bold font-display mb-6">Our Services</h4>
+            <ul className="space-y-3 text-primary-foreground/80">
+              <li><a href="#services" className="hover:text-secondary transition-colors">Channel Letters</a></li>
+              <li><a href="#services" className="hover:text-secondary transition-colors">LED Video Walls</a></li>
+              <li><a href="#services" className="hover:text-secondary transition-colors">Vinyl Graphics</a></li>
+              <li><a href="#services" className="hover:text-secondary transition-colors">Custom Awnings</a></li>
+              <li><a href="#services" className="hover:text-secondary transition-colors">Push-Through Signs</a></li>
+              <li><a href="#services" className="hover:text-secondary transition-colors">Service & Repair</a></li>
+            </ul>
           </div>
 
-          <div className="flex flex-col gap-4 text-xs text-muted-foreground uppercase">
-            <div className="text-xs font-bold text-primary tracking-widest mb-2">DIAGNOSTICS</div>
-            <p>V_1.0.0</p>
-            <p>&copy; {new Date().getFullYear()} ALL SIGNS LLC</p>
-            <p>ALL RIGHTS RESERVED</p>
-            <div className="mt-auto pt-4 flex items-center gap-2">
-              <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-              SYSTEM NOMINAL
-            </div>
+          {/* Contact */}
+          <div>
+            <h4 className="text-lg font-bold font-display mb-6">Contact Us</h4>
+            <ul className="space-y-4 text-primary-foreground/80">
+              <li className="flex items-start gap-3">
+                <MapPin className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
+                <span>28 Cambria Ave<br/>Pleasantville, NJ 08232</span>
+              </li>
+              <li className="flex items-center gap-3">
+                <Phone className="w-5 h-5 text-secondary shrink-0" />
+                <a href="tel:6098390122" className="hover:text-secondary transition-colors">(609) 839-0122</a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Mail className="w-5 h-5 text-secondary shrink-0" />
+                <a href="mailto:info@allsignsllc.com" className="hover:text-secondary transition-colors">info@allsignsllc.com</a>
+              </li>
+            </ul>
           </div>
 
+          {/* Hours & CTA */}
+          <div>
+            <h4 className="text-lg font-bold font-display mb-6">Business Hours</h4>
+            <ul className="space-y-4 text-primary-foreground/80 mb-6">
+              <li className="flex items-center gap-3">
+                <Clock className="w-5 h-5 text-secondary shrink-0" />
+                <span>Mon - Fri: 8:00 AM - 5:00 PM</span>
+              </li>
+              <li className="flex items-center gap-3">
+                <Clock className="w-5 h-5 text-secondary shrink-0 opacity-0" />
+                <span>Sat - Sun: Closed</span>
+              </li>
+            </ul>
+            <a href="#contact" className="inline-flex items-center gap-2 bg-secondary text-secondary-foreground px-6 py-3 rounded-md font-bold hover:bg-secondary/90 transition-colors w-full justify-center">
+              Request a Quote <ArrowRight className="w-4 h-4" />
+            </a>
+          </div>
+
+        </div>
+
+        <div className="border-t border-primary-foreground/20 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-primary-foreground/60">
+          <p>&copy; {new Date().getFullYear()} All Signs LLC. All rights reserved.</p>
+          <div className="flex items-center gap-6">
+            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
+            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
+          </div>
         </div>
       </div>
     </footer>
