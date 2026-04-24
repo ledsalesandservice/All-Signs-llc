@@ -57,60 +57,60 @@
   --app-font-display: 'Space Mono', monospace;
   --radius: 0rem;
 
-  /* Blueprint / Technical Theme */
-  --background: 222 47% 5%;
-  --foreground: 210 40% 98%;
-  --border: 217 33% 17%;
-  
-  --card: 222 47% 5%;
-  --card-foreground: 210 40% 98%;
-  --card-border: 217 33% 17%;
-  
-  --popover: 222 47% 5%;
-  --popover-foreground: 210 40% 98%;
-  --popover-border: 217 33% 17%;
-  
-  --primary: 65 100% 50%; /* Neon Yellow-Green */
-  --primary-foreground: 222 47% 5%;
-  
-  --secondary: 217 33% 17%;
-  --secondary-foreground: 210 40% 98%;
-  
-  --muted: 217 33% 17%;
-  --muted-foreground: 215 20.2% 65.1%;
-  
-  --accent: 217 33% 17%;
-  --accent-foreground: 210 40% 98%;
-  
-  --destructive: 0 84.2% 60.2%;
-  --destructive-foreground: 210 40% 98%;
-  
-  --input: 217 33% 17%;
-  --ring: 65 100% 50%;
+  /* All Signs LLC — Navy + Chrome + Cherry Red (matches logo) */
+  --background: 218 55% 7%;            /* deep navy */
+  --foreground: 210 30% 96%;           /* chrome white */
+  --border: 215 35% 22%;               /* navy border */
+
+  --card: 218 50% 10%;
+  --card-foreground: 210 30% 96%;
+  --card-border: 215 35% 22%;
+
+  --popover: 218 50% 10%;
+  --popover-foreground: 210 30% 96%;
+  --popover-border: 215 35% 22%;
+
+  --primary: 354 78% 50%;              /* cherry red (logo script) */
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 213 60% 28%;            /* mid navy / chrome blue */
+  --secondary-foreground: 210 30% 96%;
+
+  --muted: 218 35% 14%;
+  --muted-foreground: 212 25% 70%;
+
+  --accent: 210 55% 65%;               /* chrome silver-blue highlight */
+  --accent-foreground: 218 55% 7%;
+
+  --destructive: 354 78% 50%;
+  --destructive-foreground: 0 0% 100%;
+
+  --input: 215 35% 22%;
+  --ring: 354 78% 50%;
 }
 
 .dark {
-  --background: 222 47% 5%;
-  --foreground: 210 40% 98%;
-  --border: 217 33% 17%;
-  --card: 222 47% 5%;
-  --card-foreground: 210 40% 98%;
-  --card-border: 217 33% 17%;
-  --popover: 222 47% 5%;
-  --popover-foreground: 210 40% 98%;
-  --popover-border: 217 33% 17%;
-  --primary: 65 100% 50%;
-  --primary-foreground: 222 47% 5%;
-  --secondary: 217 33% 17%;
-  --secondary-foreground: 210 40% 98%;
-  --muted: 217 33% 17%;
-  --muted-foreground: 215 20.2% 65.1%;
-  --accent: 217 33% 17%;
-  --accent-foreground: 210 40% 98%;
-  --destructive: 0 84.2% 60.2%;
-  --destructive-foreground: 210 40% 98%;
-  --input: 217 33% 17%;
-  --ring: 65 100% 50%;
+  --background: 218 55% 7%;
+  --foreground: 210 30% 96%;
+  --border: 215 35% 22%;
+  --card: 218 50% 10%;
+  --card-foreground: 210 30% 96%;
+  --card-border: 215 35% 22%;
+  --popover: 218 50% 10%;
+  --popover-foreground: 210 30% 96%;
+  --popover-border: 215 35% 22%;
+  --primary: 354 78% 50%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 213 60% 28%;
+  --secondary-foreground: 210 30% 96%;
+  --muted: 218 35% 14%;
+  --muted-foreground: 212 25% 70%;
+  --accent: 210 55% 65%;
+  --accent-foreground: 218 55% 7%;
+  --destructive: 354 78% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --input: 215 35% 22%;
+  --ring: 354 78% 50%;
 }
 
 @layer base {

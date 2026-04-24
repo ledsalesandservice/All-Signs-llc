@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Phone, Menu, X, ArrowUpRight } from "lucide-react";
 import { useState } from "react";
-import logoImg from '@assets/image_1776994760448.png';
+import logoImg from '@assets/image_1776997745490.png';
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -12,7 +12,7 @@ export function Navbar() {
         
         {/* Logo Section */}
         <Link href="/" className="flex items-center px-6 border-r border-border hover:bg-white/5 transition-colors group">
-          <img src={logoImg} alt="All Signs LLC" className="h-10 w-auto group-hover:opacity-80 transition-opacity invert" />
+          <img src={logoImg} alt="All Signs LLC" className="h-12 w-auto group-hover:opacity-90 transition-opacity" />
         </Link>
 
         {/* Desktop Nav */}

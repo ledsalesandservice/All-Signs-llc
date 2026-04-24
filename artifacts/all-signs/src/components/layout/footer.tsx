@@ -1,4 +1,4 @@
-import logoImg from '@assets/image_1776994760448.png';
+import logoImg from '@assets/image_1776997745490.png';
 
 export function Footer() {
   return (
@@ -9,7 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 border border-border bg-background/80 backdrop-blur p-8">
           
           <div className="md:col-span-2 flex flex-col gap-6 border-b md:border-b-0 md:border-r border-border pb-8 md:pb-0 md:pr-8">
-            <img src={logoImg} alt="All Signs LLC" className="h-8 w-auto invert opacity-50" />
+            <img src={logoImg} alt="All Signs LLC" className="h-10 w-auto opacity-90" />
             <div className="space-y-1 text-xs text-muted-foreground uppercase">
               <p>ID: ALL_SIGNS_LLC_NJ</p>
               <p>COORD: 28 CAMBRIA AVE, PLEASANTVILLE, NJ 08232</p>
