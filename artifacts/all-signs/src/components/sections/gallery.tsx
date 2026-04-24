@@ -74,8 +74,8 @@ const projects: Project[] = [
     img: g8,
     name: "Sakura Japanese Steakhouse",
     location: "South Jersey",
-    tag: "Channel Letters + Custom Awnings",
-    story: "Channel letters paired with custom striped fabric awnings — a full storefront makeover for a local hibachi and sushi favorite.",
+    tag: "Storefront Channel Letters",
+    story: "Custom-fabricated channel letters for the local hibachi and sushi favorite — clean storefront branding for a busy plaza tenant.",
   },
   {
     img: g9,
@@ -88,8 +88,8 @@ const projects: Project[] = [
     img: g10,
     name: "Surroundings Furniture",
     location: "Northfield, NJ (Tilton Rd)",
-    tag: "Digital LED Message Board",
-    story: "A 4'x8' programmable LED message board installation for the local interior design and furniture showroom — All Signs trucks on site.",
+    tag: "Pylon Sign Installation",
+    story: "A two-piece roadside pylon sign installed for the local interior design and furniture showroom on Tilton Road — All Signs trucks on site, bucket up.",
   },
   {
     img: g11,

@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 import serviceChannel from "@assets/IMG_9001_1777001330394.jpeg";
 import servicePush from "@assets/IMG_8980_1777001383006.jpeg";
 import serviceVinyl from "@assets/IMG_8981_1777001383005.jpeg";
-import serviceAwning from "@assets/IMG_8983_1777001383005.jpeg";
+import serviceAwning from "@assets/IMG_8987_1777001349378.jpeg";
 import serviceExterior from "@assets/IMG_8994_1777001349378.jpeg";
 import serviceLed from "@assets/IMG_8989_1777001349378.jpeg";
 
@@ -28,7 +28,7 @@ const services = [
   { 
     id: "awning", 
     title: "Custom Awnings", 
-    desc: "Enhance your shop's exterior with beautiful, weather-resistant fabric awnings that provide shade and feature your integrated business branding.",
+    desc: "We fabricate weather-resistant fabric awnings in our shop and deliver them ready to install — branded, striped, or solid, built to your storefront's exact dimensions.",
     img: serviceAwning
   },
   { 
@@ -57,30 +57,25 @@ export function Services() {
           <div className="grid grid-cols-1 lg:grid-cols-2">
             <div className="p-8 lg:p-12 flex flex-col justify-center">
               <div className="inline-block bg-secondary/10 text-secondary text-sm font-bold px-3 py-1 rounded-full w-max mb-6">
-                OUR SPECIALTY
+                LED & DIGITAL DISPLAYS
               </div>
               <h4 className="text-3xl font-display font-bold text-primary mb-4">LED Video Walls & Digital Displays</h4>
               
               <div className="space-y-4 text-muted-foreground text-lg mb-8">
                 <p>
-                  We engineer and install programmable LED video walls and digital message boards for commercial applications of <strong>every size</strong>.
+                  We engineer and install programmable LED video walls and digital message boards for commercial applications of <strong>every size</strong> — from compact 4'x8' storefront panels up to large architectural facades.
                 </p>
-                <div className="bg-muted p-4 rounded-lg border-l-4 border-secondary">
-                  <p className="text-foreground font-medium">
-                    Our specialty is the <strong>4'x8' storefront display</strong>. This is the sweet spot for mom-and-pop shops, local retail, and neighborhood businesses looking for high-impact digital messaging without massive stadium-scale budgets.
-                  </p>
-                </div>
                 <p>
-                  From single-panel 4x8 window units up to large exterior architectural facades, we handle the mounting hardware, power supply routing, and digital controller setup.
+                  Our team handles the mounting hardware, power supply routing, and digital controller setup so your display is ready to run on day one.
                 </p>
               </div>
 
               <a href="#contact" className="inline-flex items-center gap-2 text-secondary font-bold hover:text-primary transition-colors mt-auto group">
-                Ask about our 4'x8' packages <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                Get a quote on your LED display <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </a>
             </div>
             <div className="relative h-64 lg:h-auto min-h-[400px]">
-              <img src={serviceLed} alt="4x8 LED message board installation by All Signs LLC" className="absolute inset-0 w-full h-full object-cover" />
+              <img src={serviceLed} alt="LED message board installation by All Signs LLC" className="absolute inset-0 w-full h-full object-cover" />
             </div>
           </div>
         </div>

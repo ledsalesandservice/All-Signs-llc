@@ -3,7 +3,7 @@ import heroBg from "@assets/IMG_8993_1777001349378.jpeg";
 
 export function Hero() {
   return (
-    <section className="relative min-h-[90dvh] flex items-center pt-20">
+    <section className="relative min-h-[90dvh] flex items-center pt-32 md:pt-28 pb-12">
       {/* Background Image & Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
