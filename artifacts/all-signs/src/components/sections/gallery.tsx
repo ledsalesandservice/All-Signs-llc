@@ -14,6 +14,12 @@ import g12 from "@assets/IMG_8987_1777001349378.jpeg";
 import g13 from "@assets/IMG_9022_1777005833311.jpeg";
 import g14 from "@assets/IMG_9025_1777005833312.jpeg";
 import g15 from "@assets/IMG_9023_1777005833312.jpeg";
+import g16 from "@assets/IMG_8998_1777006384622.jpeg";
+import g17 from "@assets/IMG_8999_1777006384622.jpeg";
+import g18 from "@assets/IMG_8984_1777006384622.jpeg";
+import g19 from "@assets/IMG_8977_1777006384622.jpeg";
+import g20 from "@assets/IMG_8976_1777006384622.jpeg";
+import g21 from "@assets/IMG_8974_1777006384622.png";
 
 type Project = {
   img: string;
@@ -24,6 +30,20 @@ type Project = {
 };
 
 const projects: Project[] = [
+  {
+    img: g16,
+    name: "Wildwood Boardwalk Sign",
+    location: "Wildwood, NJ — Morey's Piers",
+    tag: "Iconic Boardwalk Landmark",
+    story: "Three months in our shop. One unforgettable lift day. The massive 'Wildwood' oval craned into place at the entrance to Morey's Piers — one of the proudest builds we've ever delivered.",
+  },
+  {
+    img: g17,
+    name: "Wildwood Sign — In the Shop",
+    location: "Pleasantville, NJ (Fabrication)",
+    tag: "In-House Fabrication",
+    story: "The 'W' getting its finishing touches before the trip down to the boardwalk — every letter dimensional, every curve hand-finished in our Pleasantville shop.",
+  },
   {
     img: g1,
     name: "Sandi Pointe Coastal Bistro",
@@ -128,6 +148,34 @@ const projects: Project[] = [
     location: "Wildwood, NJ",
     tag: "LED Video Panel Tower",
     story: "A stacked column of programmable LED video panels mounted to the tower of the Wildwood resort — visible from blocks down the strip.",
+  },
+  {
+    img: g18,
+    name: "Atlantic Holistic Center",
+    location: "South Jersey (Mall Storefront)",
+    tag: "Halo-Lit Channel Letters",
+    story: "Halo-lit dimensional letters and logos for the wellness center storefront — clean modern branding that glows softly after closing.",
+  },
+  {
+    img: g19,
+    name: "Silver Secret Jewelry",
+    location: "Wildwood Boardwalk, NJ",
+    tag: "Boardwalk Storefront Suite",
+    story: "Cabinet sign and full awning lettering for the boardwalk jewelry shop — All Signs crew up on the scaffolding making it happen.",
+  },
+  {
+    img: g20,
+    name: "Atlantic City Bar & Grill — Building Mural",
+    location: "Atlantic City, NJ",
+    tag: "Large-Format Printed Mural",
+    story: "A wraparound printed mural with the AC skyline and the Bar & Grill's signature logo — mounted high on the building with our bucket truck.",
+  },
+  {
+    img: g21,
+    name: "Philly Steaks",
+    location: "South Jersey",
+    tag: "Channel Letters In-Shop",
+    story: "A full set of black-faced illuminated channel letters fabricated in our Pleasantville shop — staged on the table before heading out for install.",
   },
 ];
 
