@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "kaX3g3GUYXpPMZhFVWWD7"
+uri = "file://artifacts/all-signs/src/assets/hero-bg.png"
+type = "image"
+title = "neon fabrication shop hero"
+
+[[generated]]
+id = "ok8soJs8NRzS6symkKoBk"
+uri = "file://artifacts/all-signs/src/assets/channel-letters.png"
+type = "image"
+title = "channel letters glowing"
+
+[[generated]]
+id = "XjkecSFTLLi51BhQLtpz4"
+uri = "file://artifacts/all-signs/src/assets/led-wall.png"
+type = "image"
+title = "led video wall"
+
+[[generated]]
+id = "GQtjkIoCjPETiDLarfNKp"
+uri = "file://artifacts/all-signs/src/assets/welding.png"
+type = "image"
+title = "welding steel sign"
