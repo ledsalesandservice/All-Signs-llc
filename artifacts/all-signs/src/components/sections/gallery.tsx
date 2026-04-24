@@ -1,3 +1,4 @@
+import { MapPin } from "lucide-react";
 import g1 from "@assets/IMG_8993_1777001349378.jpeg";
 import g2 from "@assets/IMG_9001_1777001330394.jpeg";
 import g3 from "@assets/IMG_8996_1777001330394.png";
@@ -11,19 +12,99 @@ import g10 from "@assets/IMG_8989_1777001349378.jpeg";
 import g11 from "@assets/IMG_8981_1777001383005.jpeg";
 import g12 from "@assets/IMG_8987_1777001349378.jpeg";
 
-const galleryImages = [
-  { img: g1, alt: "Custom mermaid blade sign for Sandi Pointe Coastal Bistro" },
-  { img: g2, alt: "Red illuminated channel letters for Atilis Gym storefront" },
-  { img: g3, alt: "Custom hand-painted blade sign for Atlantic City Bar & Grill" },
-  { img: g4, alt: "Large illuminated sign installed for Surfside Casual Furniture" },
-  { img: g5, alt: "Green channel letter sign for The Healing Side dispensary" },
-  { img: g6, alt: "Red neon channel letters for Angelo's Italian Cuisine" },
-  { img: g7, alt: "Massive channel letters and custom shield for Circle Liquor Store" },
-  { img: g8, alt: "Channel letters and striped fabric awnings for Sakura Japanese Steakhouse" },
-  { img: g9, alt: "Modern dimensional letters for Icona Golden Inn" },
-  { img: g10, alt: "All Signs crew installing a digital LED message board for Surroundings" },
-  { img: g11, alt: "Full vehicle wrap for Lanz Pet Care mobile grooming" },
-  { img: g12, alt: "Custom striped awnings fabricated for Rita's Italian Ice locations" },
+type Project = {
+  img: string;
+  name: string;
+  location: string;
+  tag: string;
+  story: string;
+};
+
+const projects: Project[] = [
+  {
+    img: g1,
+    name: "Sandi Pointe Coastal Bistro",
+    location: "Somers Point, NJ",
+    tag: "Custom Blade Sign",
+    story: "A custom-shaped mermaid blade sign for the bistro at 908 Shore Road — the same spot where the legendary Bubba Mac Shack rocked the shore in the early 2000s.",
+  },
+  {
+    img: g2,
+    name: "Atilis Gym",
+    location: "Atlantic County, NJ",
+    tag: "Illuminated Channel Letters",
+    story: "Red illuminated channel letters for the no-nonsense iron-house brand that's been part of the Jersey Shore lifting scene since 1974.",
+  },
+  {
+    img: g3,
+    name: "Atlantic City Bar & Grill",
+    location: "Atlantic City, NJ",
+    tag: "Hand-Painted Blade Sign",
+    story: "A custom blade sign for the AC institution that started as Mama Tucci's Pizzeria back in the early 1970s — Pacific & South Carolina, still going strong.",
+  },
+  {
+    img: g4,
+    name: "Surfside Casual Furniture",
+    location: "South Jersey",
+    tag: "Storefront Cabinet Sign",
+    story: "Large illuminated branding for the family-owned outdoor furniture destination — going up on installation day.",
+  },
+  {
+    img: g5,
+    name: "The Healing Side",
+    location: "South Jersey",
+    tag: "Custom Channel Letters & Logo",
+    story: "Custom-fabricated channel letters and dimensional logo for one of South Jersey's wellness dispensaries.",
+  },
+  {
+    img: g6,
+    name: "Angelo's Fairmount Tavern",
+    location: "Atlantic City, NJ",
+    tag: "Channel Letters & Neon",
+    story: "Bold red letters and warm neon for Atlantic City's beloved Italian kitchen — serving the Fairmount neighborhood since 1935.",
+  },
+  {
+    img: g7,
+    name: "Circle Liquor Store",
+    location: "Somers Point, NJ",
+    tag: "Channel Letters & Custom Shield",
+    story: "Massive dimensional letters and a hand-built crest for the Somers Point Circle landmark that's been pouring since 1938.",
+  },
+  {
+    img: g8,
+    name: "Sakura Japanese Steakhouse",
+    location: "South Jersey",
+    tag: "Channel Letters + Custom Awnings",
+    story: "Channel letters paired with custom striped fabric awnings — a full storefront makeover for a local hibachi and sushi favorite.",
+  },
+  {
+    img: g9,
+    name: "ICONA Golden Inn",
+    location: "Avalon, NJ",
+    tag: "Architectural Dimensional Letters",
+    story: "Modern dimensional branding for the reborn shore icon — originally built in 1961 by Robert Golden, today one of Avalon's most beloved oceanfront resorts.",
+  },
+  {
+    img: g10,
+    name: "Surroundings Furniture",
+    location: "Northfield, NJ (Tilton Rd)",
+    tag: "Digital LED Message Board",
+    story: "A 4'x8' programmable LED message board installation for the local interior design and furniture showroom — All Signs trucks on site.",
+  },
+  {
+    img: g11,
+    name: "Lanz Pet Care",
+    location: "Jersey Shore",
+    tag: "Full Vehicle Wrap",
+    story: "Full-color vehicle wrap for the mobile grooming trailer — built to turn every job into a billboard rolling around the Shore.",
+  },
+  {
+    img: g12,
+    name: "Rita's Italian Ice",
+    location: "Multiple South Jersey Locations",
+    tag: "Custom Branded Awnings",
+    story: "Hand-fabricated red-and-white striped awnings for the Jersey-favorite ice and custard stand — leaving the shop and headed for install.",
+  },
 ];
 
 export function Gallery() {
@@ -34,9 +115,9 @@ export function Gallery() {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div className="max-w-2xl">
             <h2 className="text-secondary font-bold tracking-wider uppercase mb-2">Our Work</h2>
-            <h3 className="text-4xl md:text-5xl font-display font-bold text-primary">Real Signs. Real South Jersey Businesses.</h3>
+            <h3 className="text-4xl md:text-5xl font-display font-bold text-primary">Built for Our South Jersey Neighbors.</h3>
             <p className="text-muted-foreground text-lg mt-4">
-              A look at signs we've designed, built, and installed for our neighbors across the shore.
+              Real signs for real businesses — from corner taverns serving since the '30s to brand-new dispensaries opening this year.
             </p>
           </div>
           <div>
@@ -46,19 +127,49 @@ export function Gallery() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
-          {galleryImages.map((item, idx) => (
-            <div key={idx} className="group relative aspect-square overflow-hidden rounded-xl bg-muted cursor-pointer shadow-sm hover:shadow-md transition-shadow">
-              <img 
-                src={item.img} 
-                alt={item.alt} 
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
-                <p className="text-white font-medium text-sm leading-snug">{item.alt}</p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {projects.map((p, idx) => (
+            <article 
+              key={idx} 
+              className="group relative bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg border border-border transition-all duration-300 flex flex-col"
+              data-testid={`gallery-card-${idx}`}
+            >
+              {/* Image */}
+              <div className="relative aspect-[4/3] overflow-hidden bg-muted">
+                <img 
+                  src={p.img} 
+                  alt={`${p.name} — ${p.tag} by All Signs LLC`}
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  loading="lazy"
+                />
+                {/* Tag pill */}
+                <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-sm text-primary text-xs font-bold uppercase tracking-wide px-3 py-1.5 rounded-full shadow-sm">
+                  {p.tag}
+                </div>
               </div>
-            </div>
+
+              {/* Caption */}
+              <div className="p-5 flex flex-col gap-2 flex-1">
+                <h4 className="font-display text-lg font-bold text-primary leading-tight">
+                  {p.name}
+                </h4>
+                <div className="flex items-center gap-1.5 text-secondary text-sm font-medium">
+                  <MapPin className="w-3.5 h-3.5 shrink-0" />
+                  <span>{p.location}</span>
+                </div>
+                <p className="text-muted-foreground text-sm leading-relaxed mt-1">
+                  {p.story}
+                </p>
+              </div>
+            </article>
           ))}
+        </div>
+
+        {/* Footer note */}
+        <div className="mt-16 text-center max-w-2xl mx-auto">
+          <p className="text-muted-foreground italic">
+            Got a building with a story? We've fabricated and reinstalled signs for places dating back 50+ years. Whether you're opening this month or you've been on Main Street since the '30s — we'd love to build yours next.
+          </p>
         </div>
 
       </div>
