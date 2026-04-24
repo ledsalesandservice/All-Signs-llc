@@ -1,55 +1,87 @@
-import { Button } from "@/components/ui/button";
-import { CheckCircle2 } from "lucide-react";
-import weldingImg from "@/assets/welding.png";
+import techFabrication from "@/assets/fabrication-tech.png";
 
 export function About() {
   return (
-    <section id="about" className="py-24 bg-background relative overflow-hidden">
-      {/* Decorative glow */}
-      <div className="absolute top-1/2 -right-1/4 w-1/2 h-1/2 bg-primary/10 rounded-full blur-[120px] pointer-events-none" />
-
-      <div className="container mx-auto px-4">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
-          <div className="relative">
-            <div className="absolute -inset-4 border border-primary/20 rounded-3xl transform -rotate-3" />
-            <img 
-              src={weldingImg} 
-              alt="Sign Fabrication" 
-              className="relative rounded-2xl w-full object-cover aspect-square shadow-2xl grayscale-[20%] hover:grayscale-0 transition-all duration-700"
-            />
+    <section id="fabrication" className="py-20 bg-background font-mono border-b border-border bg-blueprint-grid">
+      <div className="container mx-auto px-4 lg:px-8">
+        
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 border border-border bg-card shadow-2xl">
+          
+          {/* Left Column: Log */}
+          <div className="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-border p-8 flex flex-col">
+            <h2 className="text-sm text-primary uppercase tracking-widest mb-8 flex items-center gap-2">
+              <span className="w-2 h-2 bg-primary" /> [02] Fabrication
+            </h2>
             
-            <div className="absolute -bottom-6 -right-6 bg-card p-6 rounded-xl border border-border shadow-xl">
-              <div className="text-4xl font-display font-bold text-primary mb-1">100%</div>
-              <div className="text-sm font-medium text-muted-foreground uppercase tracking-wider">In-House Fabrication</div>
-            </div>
-          </div>
+            <h3 className="text-4xl uppercase font-bold tracking-tight mb-8">
+              Built<br />Tough.
+            </h3>
 
-          <div className="space-y-8">
-            <div>
-              <h2 className="text-3xl md:text-5xl font-display font-bold mb-6">Built Tough. Built Bright. Built Here.</h2>
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                We don't just broker signs; we build them. Based in Pleasantville, NJ, All Signs LLC operates a full-service fabrication facility. From raw steel and aluminum to precision LEDs and acrylics, we control the entire process to guarantee quality.
+            <div className="space-y-6 text-sm text-muted-foreground mb-12">
+              <p>
+                &gt; We operate a full-service fabrication facility in Pleasantville, NJ.
+              </p>
+              <p>
+                &gt; Control over the process equals control over the product. From raw steel and aluminum extrusions to precision CNC routing and electrical assembly, we construct everything in-house.
+              </p>
+              <p>
+                &gt; No outsourcing. No generic brokering. Pure industrial craftsmanship.
               </p>
             </div>
 
-            <div className="space-y-4">
-              {[
-                "Heavy-duty industrial materials for lasting durability",
-                "Premium LED modules for maximum brightness and efficiency",
-                "Expert installation and permitting handling",
-                "Custom designs tailored to your architecture and brand"
-              ].map((point, i) => (
-                <div key={i} className="flex items-start gap-3">
-                  <CheckCircle2 className="w-6 h-6 text-primary shrink-0" />
-                  <span className="text-foreground">{point}</span>
+            <div className="mt-auto space-y-3 pt-8 border-t border-border/50">
+              <div className="flex justify-between text-xs uppercase border-b border-border/50 pb-2">
+                <span className="text-primary">Facility</span>
+                <span>Pleasantville, NJ</span>
+              </div>
+              <div className="flex justify-between text-xs uppercase border-b border-border/50 pb-2">
+                <span className="text-primary">Materials</span>
+                <span>Steel, Alum, Acrylic</span>
+              </div>
+              <div className="flex justify-between text-xs uppercase border-b border-border/50 pb-2">
+                <span className="text-primary">Process</span>
+                <span>100% In-House</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Column: Image */}
+          <div className="lg:col-span-8 p-4 lg:p-8 bg-blueprint-grid-small relative">
+            <div className="absolute top-12 right-12 bg-background border border-border p-4 z-20 shadow-xl hidden md:block">
+              <div className="text-[10px] text-primary uppercase mb-2">Sensor Data</div>
+              <div className="flex items-center gap-4">
+                <div>
+                  <div className="text-xl font-bold">100%</div>
+                  <div className="text-[8px] text-muted-foreground uppercase">In-House</div>
                 </div>
-              ))}
+                <div className="w-px h-8 bg-border" />
+                <div>
+                  <div className="text-xl font-bold">A+</div>
+                  <div className="text-[8px] text-muted-foreground uppercase">Grade Materials</div>
+                </div>
+              </div>
             </div>
 
-            <Button size="lg" className="mt-4 bg-white text-black hover:bg-gray-200">
-              <a href="#contact">Discuss Your Project</a>
-            </Button>
+            <div className="relative w-full h-full min-h-[400px] border border-border bg-background p-2">
+              <div className="absolute top-4 left-4 text-[10px] text-primary bg-background/80 px-2 py-1 z-10 border border-primary/20 uppercase">
+                REC_LOG: WELDING_01
+              </div>
+              <img 
+                src={techFabrication} 
+                alt="Technical Fabrication" 
+                className="w-full h-full object-cover filter contrast-125 sepia-[.2] hue-rotate-[180deg] opacity-80 mix-blend-screen"
+              />
+              
+              {/* Target reticle overlay */}
+              <div className="absolute inset-0 pointer-events-none flex items-center justify-center opacity-20">
+                <div className="w-64 h-64 border border-primary rounded-full relative">
+                  <div className="absolute top-0 bottom-0 left-1/2 w-px bg-primary -translate-x-1/2" />
+                  <div className="absolute left-0 right-0 top-1/2 h-px bg-primary -translate-y-1/2" />
+                </div>
+              </div>
+            </div>
           </div>
+
         </div>
       </div>
     </section>

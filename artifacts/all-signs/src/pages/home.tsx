@@ -8,9 +8,9 @@ import { Contact } from "@/components/sections/contact";
 
 export default function Home() {
   return (
-    <main className="min-h-[100dvh] flex flex-col bg-background text-foreground">
+    <main className="min-h-[100dvh] flex flex-col bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
       <Navbar />
-      <div className="flex-1">
+      <div className="flex-1 flex flex-col">
         <Hero />
         <Services />
         <About />

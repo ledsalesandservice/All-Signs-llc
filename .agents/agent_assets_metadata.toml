@@ -24,3 +24,27 @@ id = "GQtjkIoCjPETiDLarfNKp"
 uri = "file://artifacts/all-signs/src/assets/welding.png"
 type = "image"
 title = "welding steel sign"
+
+[[generated]]
+id = "XyqktA9kuN4M_XO67Wqh0"
+uri = "file://artifacts/all-signs/src/assets/storefront-led-small.png"
+type = "image"
+title = "4x8 LED sign small storefront"
+
+[[generated]]
+id = "2mZ3VBiquMnFb9Qg8l12r"
+uri = "file://artifacts/all-signs/src/assets/storefront-led-medium.png"
+type = "image"
+title = "mid-sized LED sign brick wall"
+
+[[generated]]
+id = "emnSdvM57FVZxktp1_sWB"
+uri = "file://artifacts/all-signs/src/assets/storefront-led-large.png"
+type = "image"
+title = "large LED sign commercial building"
+
+[[generated]]
+id = "9nuhvxQH3pmG39iboC22B"
+uri = "file://artifacts/all-signs/src/assets/fabrication-tech.png"
+type = "image"
+title = "technical sign fabrication photo"

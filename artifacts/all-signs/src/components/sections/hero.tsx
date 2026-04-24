@@ -1,53 +1,89 @@
-import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowUpRight, Crosshair } from "lucide-react";
 import heroBg from "@/assets/hero-bg.png";
 
 export function Hero() {
   return (
-    <section className="relative min-h-[100dvh] flex items-center justify-center overflow-hidden pt-20">
-      {/* Background Image with Overlay */}
-      <div className="absolute inset-0 z-0">
-        <img 
-          src={heroBg} 
-          alt="Fabrication Shop" 
-          className="w-full h-full object-cover opacity-40"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-r from-background via-background/50 to-transparent" />
-      </div>
+    <section className="relative min-h-[100dvh] pt-20 flex flex-col bg-background overflow-hidden font-mono bg-blueprint-grid">
+      
+      {/* Decorative corners */}
+      <div className="absolute top-24 left-4 w-4 h-4 border-t border-l border-primary" />
+      <div className="absolute top-24 right-4 w-4 h-4 border-t border-r border-primary" />
+      <div className="absolute bottom-4 left-4 w-4 h-4 border-b border-l border-primary" />
+      <div className="absolute bottom-4 right-4 w-4 h-4 border-b border-r border-primary" />
 
-      {/* Noise Texture */}
-      <div className="absolute inset-0 z-0 opacity-20 mix-blend-overlay pointer-events-none" 
-           style={{ backgroundImage: 'url("data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E")' }}>
-      </div>
+      <div className="container mx-auto flex-1 flex flex-col lg:flex-row border-x border-border">
+        
+        {/* Left Content */}
+        <div className="flex-1 flex flex-col justify-center p-8 lg:p-16 border-b lg:border-b-0 lg:border-r border-border relative">
+          
+          <div className="absolute top-8 left-8 text-[10px] text-muted-foreground uppercase tracking-widest">
+            PROJECT_ID: AS-001 // <span className="text-primary">INITIATING</span>
+          </div>
 
-      <div className="container relative z-10 px-4 mx-auto grid lg:grid-cols-2 gap-12 items-center">
-        <div className="flex flex-col items-start gap-6 animate-in slide-in-from-bottom-8 duration-1000">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium tracking-wide">
-            <span className="w-2 h-2 rounded-full bg-primary animate-pulse shadow-[0_0_8px_rgba(255,100,0,0.8)]" />
-            Illuminating New Jersey Businesses
+          <div className="mt-12 mb-8">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold leading-none tracking-tighter text-foreground uppercase">
+              Physical<br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-b from-primary to-primary/50">Interface</span><br />
+              <span className="text-muted-foreground">Builders.</span>
+            </h1>
           </div>
           
-          <h1 className="text-5xl md:text-7xl font-display font-bold leading-[1.1] tracking-tight text-foreground">
-            We Build Signs That <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-amber-300 drop-shadow-[0_0_15px_rgba(255,100,0,0.5)]">Command Attention.</span>
-          </h1>
+          <div className="flex flex-col gap-6 max-w-lg mb-12 border-l border-primary pl-6">
+            <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
+              &gt; We do not design generic signboards. We engineer high-visibility, physical interfaces for your commercial architecture. Industrial-grade materials, precision LED mapping, raw metal fabrication. 
+            </p>
+          </div>
           
-          <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-            Industrial craftsmanship meets bold visual impact. From custom channel letters to massive LED video walls, we fabricate the visibility your business deserves.
-          </p>
-          
-          <div className="flex flex-wrap items-center gap-4 mt-4">
-            <Button size="lg" className="h-14 px-8 text-base bg-primary hover:bg-primary/90 text-primary-foreground shadow-[0_0_20px_rgba(255,100,0,0.4)] transition-all hover:shadow-[0_0_30px_rgba(255,100,0,0.6)] group">
-              <a href="#contact" className="flex items-center gap-2">
-                Get Your Quote <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </a>
-            </Button>
-            <Button size="lg" variant="outline" className="h-14 px-8 text-base border-border/50 hover:bg-white/5">
-              <a href="#gallery">View Our Work</a>
-            </Button>
+          <div className="flex flex-col sm:flex-row gap-4 mt-auto">
+            <a href="#contact" className="group relative inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground text-sm font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all tech-corner">
+              <span>Execute Build</span>
+              <ArrowUpRight className="ml-2 w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+            </a>
+            <a href="#specs" className="inline-flex items-center justify-center px-8 py-4 border border-border text-foreground text-sm uppercase tracking-widest hover:bg-white/5 transition-all">
+              View Schematics
+            </a>
           </div>
         </div>
+
+        {/* Right Visuals */}
+        <div className="flex-1 relative flex flex-col bg-blueprint-grid-small p-8 lg:p-16">
+          <div className="absolute top-4 right-4 flex gap-2">
+            <span className="w-1 h-1 bg-primary rounded-full animate-pulse" />
+            <span className="text-[10px] text-primary uppercase">Active Signal</span>
+          </div>
+
+          {/* Schematic Image Container */}
+          <div className="flex-1 border border-border p-2 bg-background/50 backdrop-blur relative group">
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 border border-primary/50 rounded-full flex items-center justify-center z-10">
+              <Crosshair className="w-6 h-6 text-primary" />
+            </div>
+            
+            <div className="absolute top-4 left-4 text-[10px] text-primary bg-background/80 px-2 py-1 z-10 border border-primary/20">
+              FIG.1: STRUCTURE
+            </div>
+
+            <div className="absolute inset-0 bg-primary/5 mix-blend-overlay z-10 group-hover:bg-transparent transition-colors" />
+            
+            <img 
+              src={heroBg} 
+              alt="Fabrication Shop" 
+              className="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700"
+            />
+
+            {/* Measurement lines */}
+            <div className="absolute -left-6 top-0 bottom-0 w-4 border-y border-l border-primary/30 hidden lg:block">
+              <div className="absolute top-1/2 -translate-y-1/2 -rotate-90 text-[10px] text-primary/70 whitespace-nowrap -ml-4">
+                H: VARIABLE
+              </div>
+            </div>
+            <div className="absolute left-0 right-0 -bottom-6 h-4 border-x border-b border-primary/30 hidden lg:block">
+              <div className="absolute left-1/2 -translate-x-1/2 text-[10px] text-primary/70 mt-1">
+                W: TO SPEC
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
   );

@@ -1,90 +1,114 @@
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 export function Contact() {
   return (
-    <section id="contact" className="py-24 bg-background relative border-t border-border/50">
-      <div className="container mx-auto px-4">
-        <div className="grid lg:grid-cols-2 gap-16">
-          <div>
-            <h2 className="text-3xl md:text-5xl font-display font-bold mb-6">Light Up Your Business.</h2>
-            <p className="text-lg text-muted-foreground mb-12 max-w-md">
-              Ready to stand out? Contact us today for a consultation and quote on your next signage project.
-            </p>
+    <section id="contact" className="py-20 bg-background font-mono border-b border-border bg-blueprint-grid">
+      <div className="container mx-auto px-4 lg:px-8">
+        
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 border border-border bg-card shadow-2xl">
+          
+          {/* Info Side */}
+          <div className="border-b lg:border-b-0 lg:border-r border-border p-8 lg:p-12 flex flex-col">
+            <h2 className="text-sm text-primary uppercase tracking-widest mb-8 flex items-center gap-2">
+              <span className="w-2 h-2 bg-primary animate-pulse" /> [04] Comms Link
+            </h2>
+            
+            <h3 className="text-4xl md:text-5xl uppercase font-bold tracking-tight mb-12">
+              Initiate<br />Sequence.
+            </h3>
 
-            <div className="space-y-8">
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
-                  <Phone className="w-5 h-5 text-primary" />
-                </div>
-                <div>
-                  <h4 className="text-lg font-bold mb-1">Call Us Directly</h4>
-                  <a href="tel:6098390122" className="text-muted-foreground hover:text-primary transition-colors text-xl font-medium tracking-wide">
-                    (609) 839-0122
-                  </a>
+            <div className="space-y-8 mt-auto">
+              <div className="border-l-2 border-primary pl-4">
+                <div className="text-[10px] text-muted-foreground uppercase tracking-widest mb-1">Direct Voice Line</div>
+                <a href="tel:6098390122" className="text-2xl text-foreground hover:text-primary transition-colors font-bold">(609) 839-0122</a>
+              </div>
+              
+              <div className="border-l-2 border-border pl-4">
+                <div className="text-[10px] text-muted-foreground uppercase tracking-widest mb-1">Physical Coordinates</div>
+                <div className="text-lg text-foreground">
+                  28 Cambria Ave<br />
+                  Pleasantville, NJ 08232
                 </div>
               </div>
-
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-full bg-card border border-border flex items-center justify-center shrink-0">
-                  <MapPin className="w-5 h-5 text-foreground" />
-                </div>
-                <div>
-                  <h4 className="text-lg font-bold mb-1">Fabrication Shop</h4>
-                  <p className="text-muted-foreground">
-                    28 Cambria Ave<br />
-                    Pleasantville, NJ 08232
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-full bg-card border border-border flex items-center justify-center shrink-0">
-                  <Clock className="w-5 h-5 text-foreground" />
-                </div>
-                <div>
-                  <h4 className="text-lg font-bold mb-1">Hours</h4>
-                  <p className="text-muted-foreground">
-                    Mon-Fri: 8:00 AM - 5:00 PM<br />
-                    Sat-Sun: Closed
-                  </p>
+              
+              <div className="border-l-2 border-border pl-4">
+                <div className="text-[10px] text-muted-foreground uppercase tracking-widest mb-1">Operational Hours</div>
+                <div className="text-lg text-foreground">
+                  MON-FRI // 0800 - 1700<br />
+                  SAT-SUN // OFFLINE
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="bg-card p-8 rounded-3xl border border-border">
-            <h3 className="text-2xl font-bold mb-6">Request a Quote</h3>
-            <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="space-y-2">
-                  <label className="text-sm font-medium">First Name</label>
-                  <Input placeholder="John" className="bg-background" />
+          {/* Form Side */}
+          <div className="p-8 lg:p-12 bg-background relative overflow-hidden">
+            <div className="absolute top-0 right-0 p-4 opacity-10">
+              <div className="w-32 h-32 border border-foreground rounded-full" />
+            </div>
+
+            <div className="relative z-10">
+              <div className="text-xs uppercase text-muted-foreground mb-8 pb-4 border-b border-border">
+                Please input project parameters below. System will route request to engineering team.
+              </div>
+
+              <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div className="space-y-2">
+                    <label className="text-[10px] uppercase text-primary tracking-widest">Param: First Name</label>
+                    <input 
+                      type="text" 
+                      className="w-full bg-card border border-border p-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors"
+                      placeholder="ENTER NAME..."
+                    />
+                  </div>
+                  <div className="space-y-2">
+                    <label className="text-[10px] uppercase text-primary tracking-widest">Param: Last Name</label>
+                    <input 
+                      type="text" 
+                      className="w-full bg-card border border-border p-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors"
+                      placeholder="ENTER LAST NAME..."
+                    />
+                  </div>
                 </div>
+
                 <div className="space-y-2">
-                  <label className="text-sm font-medium">Last Name</label>
-                  <Input placeholder="Doe" className="bg-background" />
+                  <label className="text-[10px] uppercase text-primary tracking-widest">Param: Email Auth</label>
+                  <input 
+                    type="email" 
+                    className="w-full bg-card border border-border p-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors"
+                    placeholder="ENTER EMAIL ADDRESS..."
+                  />
                 </div>
-              </div>
-              <div className="space-y-2">
-                <label className="text-sm font-medium">Email</label>
-                <Input type="email" placeholder="john@example.com" className="bg-background" />
-              </div>
-              <div className="space-y-2">
-                <label className="text-sm font-medium">Phone</label>
-                <Input type="tel" placeholder="(555) 123-4567" className="bg-background" />
-              </div>
-              <div className="space-y-2">
-                <label className="text-sm font-medium">Project Details</label>
-                <Textarea placeholder="Tell us what you're looking for..." className="min-h-[120px] bg-background" />
-              </div>
-              <Button type="submit" className="w-full h-12 text-base bg-primary hover:bg-primary/90">
-                Send Message
-              </Button>
-            </form>
+
+                <div className="space-y-2">
+                  <label className="text-[10px] uppercase text-primary tracking-widest">Param: Phone Number</label>
+                  <input 
+                    type="tel" 
+                    className="w-full bg-card border border-border p-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors"
+                    placeholder="ENTER CONTACT NUMBER..."
+                  />
+                </div>
+
+                <div className="space-y-2">
+                  <label className="text-[10px] uppercase text-primary tracking-widest">Param: Project Specs</label>
+                  <textarea 
+                    className="w-full bg-card border border-border p-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors min-h-[150px] resize-y"
+                    placeholder="DESCRIBE REQUIRED SIGNAGE, DIMENSIONS, OR LED WALL REQUEST..."
+                  />
+                </div>
+
+                <button 
+                  type="submit" 
+                  className="group relative w-full flex items-center justify-between p-4 bg-primary text-primary-foreground text-sm font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all tech-corner"
+                >
+                  <span>Transmit Data</span>
+                  <ArrowUpRight className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                </button>
+              </form>
+            </div>
           </div>
+
         </div>
       </div>
     </section>

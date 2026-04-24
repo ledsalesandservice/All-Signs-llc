@@ -1,55 +1,66 @@
 import { Link } from "wouter";
-import { Phone, MapPin, Menu, X } from "lucide-react";
+import { Phone, Menu, X, ArrowUpRight } from "lucide-react";
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
 import logoImg from '@assets/image_1776994760448.png';
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
-      <div className="container mx-auto px-4 h-20 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3 relative z-10">
-          <img src={logoImg} alt="All Signs LLC" className="h-12 w-auto" />
+    <header className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border font-mono">
+      <div className="container mx-auto flex items-stretch h-20">
+        
+        {/* Logo Section */}
+        <Link href="/" className="flex items-center px-6 border-r border-border hover:bg-white/5 transition-colors group">
+          <img src={logoImg} alt="All Signs LLC" className="h-10 w-auto group-hover:opacity-80 transition-opacity invert" />
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8">
-          <a href="#services" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Services</a>
-          <a href="#about" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Our Craft</a>
-          <a href="#gallery" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Work</a>
-          <div className="flex items-center gap-2 text-sm font-medium text-primary">
-            <Phone className="w-4 h-4" />
-            (609) 839-0122
+        <nav className="hidden md:flex flex-1">
+          <a href="#specs" className="flex items-center justify-center px-8 border-r border-border text-xs uppercase tracking-widest text-muted-foreground hover:text-primary hover:bg-primary/5 transition-all">
+            [01] Specs
+          </a>
+          <a href="#fabrication" className="flex items-center justify-center px-8 border-r border-border text-xs uppercase tracking-widest text-muted-foreground hover:text-primary hover:bg-primary/5 transition-all">
+            [02] Fabrication
+          </a>
+          <a href="#gallery" className="flex items-center justify-center px-8 border-r border-border text-xs uppercase tracking-widest text-muted-foreground hover:text-primary hover:bg-primary/5 transition-all">
+            [03] Schematics
+          </a>
+          
+          <div className="flex-1" /> {/* Spacer */}
+
+          <div className="flex items-center px-8 border-l border-border text-xs text-muted-foreground gap-2 bg-blueprint-grid-small">
+            <Phone className="w-3 h-3 text-primary" />
+            <a href="tel:6098390122" className="hover:text-primary transition-colors">SYS.COMM: 609.839.0122</a>
           </div>
-          <Button asChild className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_15px_rgba(255,100,0,0.5)]">
-            <a href="#contact">Get a Quote</a>
-          </Button>
+          
+          <a href="#contact" className="flex items-center justify-center px-8 bg-primary text-primary-foreground text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all gap-2 tech-corner">
+            Init Sequence <ArrowUpRight className="w-4 h-4" />
+          </a>
         </nav>
 
         {/* Mobile Toggle */}
-        <button className="md:hidden relative z-10 text-foreground" onClick={() => setIsOpen(!isOpen)}>
-          {isOpen ? <X /> : <Menu />}
-        </button>
+        <div className="flex-1 flex justify-end md:hidden">
+          <button className="px-6 border-l border-border flex items-center text-primary" onClick={() => setIsOpen(!isOpen)}>
+            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+          </button>
+        </div>
 
         {/* Mobile Nav */}
         {isOpen && (
-          <div className="fixed inset-0 bg-background/95 backdrop-blur-xl z-0 flex flex-col items-center justify-center gap-8 animate-in fade-in duration-200">
-            <a href="#services" onClick={() => setIsOpen(false)} className="text-2xl font-display font-bold text-foreground">Services</a>
-            <a href="#about" onClick={() => setIsOpen(false)} className="text-2xl font-display font-bold text-foreground">Our Craft</a>
-            <a href="#gallery" onClick={() => setIsOpen(false)} className="text-2xl font-display font-bold text-foreground">Work</a>
-            <a href="#contact" onClick={() => setIsOpen(false)} className="text-2xl font-display font-bold text-primary">Get a Quote</a>
-            <div className="flex flex-col items-center gap-4 mt-8 text-muted-foreground">
-              <div className="flex items-center gap-2">
-                <Phone className="w-5 h-5" />
-                (609) 839-0122
-              </div>
-              <div className="flex items-center gap-2 text-center max-w-[200px]">
-                <MapPin className="w-5 h-5 shrink-0" />
-                28 Cambria Ave, Pleasantville, NJ 08232
-              </div>
-            </div>
+          <div className="fixed top-20 left-0 right-0 bg-background border-b border-border z-40 flex flex-col font-mono text-sm uppercase tracking-widest">
+            <a href="#specs" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border flex justify-between items-center text-foreground hover:text-primary">
+              <span className="text-muted-foreground">[01]</span> Specs
+            </a>
+            <a href="#fabrication" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border flex justify-between items-center text-foreground hover:text-primary">
+              <span className="text-muted-foreground">[02]</span> Fabrication
+            </a>
+            <a href="#gallery" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border flex justify-between items-center text-foreground hover:text-primary">
+              <span className="text-muted-foreground">[03]</span> Schematics
+            </a>
+            <a href="#contact" onClick={() => setIsOpen(false)} className="px-6 py-4 border-b border-border flex justify-between items-center bg-primary text-primary-foreground font-bold">
+              Init Sequence <ArrowUpRight className="w-4 h-4" />
+            </a>
           </div>
         )}
       </div>
