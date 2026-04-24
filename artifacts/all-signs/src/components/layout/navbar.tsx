@@ -16,12 +16,16 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? "bg-white shadow-md py-2" : "bg-white/95 backdrop-blur-sm py-4"}`}>
+    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? "bg-white shadow-md py-2" : "bg-white/95 backdrop-blur-sm py-3 md:py-4"}`}>
       <div className="container mx-auto px-4 lg:px-8 flex items-center justify-between">
         
         {/* Logo Section */}
         <Link href="/" className="flex items-center">
-          <img src={logoImg} alt="All Signs LLC" className="h-14 w-auto md:h-16 transition-all" />
+          <img 
+            src={logoImg} 
+            alt="All Signs LLC" 
+            className={`w-auto transition-all duration-300 ${scrolled ? "h-12 md:h-14" : "h-20 md:h-28"}`}
+          />
         </Link>
 
         {/* Desktop Nav */}
