@@ -1,5 +1,5 @@
 import { ArrowRight, Phone } from "lucide-react";
-import heroBg from "@/assets/hero-bg-new.png";
+import heroBg from "@assets/IMG_8993_1777001349378.jpeg";
 
 export function Hero() {
   return (
@@ -11,8 +11,8 @@ export function Hero() {
           alt="South Jersey's Custom Sign Shop" 
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-primary/80 mix-blend-multiply" />
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/80 to-transparent" />
+        <div className="absolute inset-0 bg-primary/40" />
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/70 to-primary/20" />
       </div>
 
       <div className="container mx-auto px-4 lg:px-8 relative z-10">

@@ -1,10 +1,10 @@
 import { ArrowRight } from "lucide-react";
-import serviceChannel from "@/assets/service-channel.png";
-import servicePush from "@/assets/service-push.png";
-import serviceVinyl from "@/assets/service-vinyl.png";
-import serviceLed from "@/assets/service-led.png";
-import serviceAwning from "@/assets/service-awning.png";
-import serviceExterior from "@/assets/service-exterior.png";
+import serviceChannel from "@assets/IMG_9001_1777001330394.jpeg";
+import servicePush from "@assets/IMG_8980_1777001383006.jpeg";
+import serviceVinyl from "@assets/IMG_8981_1777001383005.jpeg";
+import serviceAwning from "@assets/IMG_8983_1777001383005.jpeg";
+import serviceExterior from "@assets/IMG_8994_1777001349378.jpeg";
+import serviceLed from "@assets/IMG_8989_1777001349378.jpeg";
 
 const services = [
   { 
@@ -15,14 +15,14 @@ const services = [
   },
   { 
     id: "push", 
-    title: "Push-Through Signs", 
-    desc: "For a modern, high-end architectural look, our push-through acrylic signs offer a clean, multi-dimensional glow perfect for contemporary businesses.",
+    title: "Push-Through & Dimensional Signs", 
+    desc: "For a modern, high-end architectural look, our push-through acrylic and dimensional signs offer a clean, multi-dimensional glow perfect for hotels, offices, and contemporary businesses.",
     img: servicePush
   },
   { 
     id: "vinyl", 
-    title: "Vinyl Graphics & Lettering", 
-    desc: "Transform your windows, walls, and vehicles. We use premium vinyl to create crisp, durable graphics that turn empty space into advertising.",
+    title: "Vinyl Graphics & Vehicle Wraps", 
+    desc: "Transform your windows, walls, and vehicles. We use premium vinyl to create crisp, durable graphics — from full vehicle wraps to storefront window lettering.",
     img: serviceVinyl
   },
   { 
@@ -63,7 +63,7 @@ export function Services() {
               
               <div className="space-y-4 text-muted-foreground text-lg mb-8">
                 <p>
-                  We engineer and install programmable LED video walls for commercial applications of <strong>every size</strong>.
+                  We engineer and install programmable LED video walls and digital message boards for commercial applications of <strong>every size</strong>.
                 </p>
                 <div className="bg-muted p-4 rounded-lg border-l-4 border-secondary">
                   <p className="text-foreground font-medium">
@@ -79,8 +79,8 @@ export function Services() {
                 Ask about our 4'x8' packages <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </a>
             </div>
-            <div className="relative h-64 lg:h-auto">
-              <img src={serviceLed} alt="4x8 LED Video Wall Display" className="absolute inset-0 w-full h-full object-cover" />
+            <div className="relative h-64 lg:h-auto min-h-[400px]">
+              <img src={serviceLed} alt="4x8 LED message board installation by All Signs LLC" className="absolute inset-0 w-full h-full object-cover" />
             </div>
           </div>
         </div>

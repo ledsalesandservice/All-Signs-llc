@@ -1,5 +1,5 @@
 import { CheckCircle2 } from "lucide-react";
-import aboutShop from "@/assets/about-shop.png";
+import aboutShop from "@assets/IMG_8975_1777001383006.png";
 
 export function About() {
   return (
