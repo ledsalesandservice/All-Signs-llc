@@ -63,7 +63,7 @@ export function Services() {
               
               <div className="space-y-4 text-muted-foreground text-lg mb-8">
                 <p>
-                  We engineer and install programmable LED video walls and digital message boards for commercial applications of <strong>every size</strong> — from compact 4'x8' storefront panels up to large architectural facades.
+                  We engineer and install programmable LED video walls and digital message boards for commercial applications of <strong>every size</strong> — from compact storefront panels up to large architectural facades.
                 </p>
                 <p>
                   Our team handles the mounting hardware, power supply routing, and digital controller setup so your display is ready to run on day one.
