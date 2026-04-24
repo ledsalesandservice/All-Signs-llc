@@ -53,8 +53,8 @@ export function Contact() {
                   </div>
                   <div>
                     <p className="text-sm font-bold text-muted-foreground uppercase tracking-wider mb-1">Email</p>
-                    <a href="mailto:info@allsignsllc.com" className="text-lg font-medium text-foreground hover:text-secondary transition-colors">
-                      info@allsignsllc.com
+                    <a href="mailto:allsignsllc@gmail.com" className="text-lg font-medium text-foreground hover:text-secondary transition-colors">
+                      allsignsllc@gmail.com
                     </a>
                   </div>
                 </div>
